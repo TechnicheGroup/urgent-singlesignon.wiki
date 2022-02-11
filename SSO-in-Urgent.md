@@ -17,9 +17,9 @@ To access this, the developers of the third party identity provider would need t
 
 The URLs to use when submitting the SAML request to the Urgent platform are –
  
-* https://<INSTANCE>/Account/SingleSignOn/ROSI
-* https://<INSTANCE>/Account/SingleSignOnAuthenticate/ROSI
-* https://<INSTANCE>/Account/SingleSignOnLogout
+* https://{INSTANCE}/Account/SingleSignOn/ROSI
+* https://{INSTANCE}/Account/SingleSignOnAuthenticate/ROSI
+* https://{INSTANCE}/Account/SingleSignOnLogout
  
 The SAML module in the Urgent platform can also perform some additional functions when a user logs in, including –
 * Create Users
